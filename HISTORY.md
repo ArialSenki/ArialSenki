@@ -1,60 +1,57 @@
-# Release history / Historial de versiones
+# Release history
 
-**2026-12-20** · [Mod directory / Catálogo](https://github.com/ArialSenki)
+[Current downloads](https://github.com/ArialSenki) · [Nexus profile](https://www.nexusmods.com/profile/ArialSenki) · [Support](https://github.com/ArialSenki/.github)
 
-Choose a project to see its downloads. Click a date for the Nexus file list or the GitHub release. A linked version opens its source, with † for a matching commit. **Archive** marks retired files. A dash means I found no matching entry on that platform. I group variants under the same version. Matching numbers do not guarantee identical files.
+Choose a project to see each version, its original Nexus date and the files on GitHub. I group standard and compatibility downloads together. For an older mod list, check the version inside the archive before you install it.
 
-Elige un proyecto y abre una fecha para ver sus archivos en Nexus o la publicación de GitHub. Las versiones con enlace apuntan al código y † identifica un cambio concreto. **Archive** indica archivos retirados. Un guion indica que no encontré una publicación equivalente en esa plataforma. Agrupo las variantes de una misma versión. Las fechas pueden diferir entre plataformas y los archivos pueden ser distintos.
+| Project history | Nexus versions | GitHub releases |
+| --- | ---: | ---: |
+| [MO2 Revamped](https://github.com/ArialSenki/MO2-Revamped/blob/main/HISTORY.md) | [11](https://www.nexusmods.com/site/mods/2612?tab=files) | [26](https://github.com/ArialSenki/MO2-Revamped/releases) |
+| [NativeTweaks](https://github.com/ArialSenki/NativeTweaks/blob/main/HISTORY.md) | [36](https://www.nexusmods.com/eldenring/mods/11339?tab=files) | [32](https://github.com/ArialSenki/NativeTweaks/releases) |
+| [Multiple Spirit Ashes](https://github.com/ArialSenki/MultipleSpiritAshes/blob/main/HISTORY.md) | [15](https://www.nexusmods.com/eldenring/mods/11158?tab=files) | [14](https://github.com/ArialSenki/MultipleSpiritAshes/releases) |
+| [NPC Spawner](https://github.com/ArialSenki/NpcSpawner/blob/main/HISTORY.md) | [7](https://www.nexusmods.com/eldenring/mods/11612?tab=files) | [7](https://github.com/ArialSenki/NpcSpawner/releases) |
+| [Tarnished HUD](https://github.com/ArialSenki/Tarnished/blob/main/HISTORY.md#tarnished-hud) | [7](https://www.nexusmods.com/eldenring/mods/11123?tab=files) | [3](https://github.com/ArialSenki/Tarnished/releases) |
+| [Tarnished Vitals](https://github.com/ArialSenki/Tarnished/blob/main/HISTORY.md#tarnished-vitals) | [6](https://www.nexusmods.com/eldenring/mods/11105?tab=files) | [6](https://github.com/ArialSenki/Tarnished/releases) |
+| [Elden Ring MO2 Support Plugin](https://github.com/ArialSenki/EldenRing-MO2-Support/blob/main/HISTORY.md) | [3](https://www.nexusmods.com/eldenring/mods/11154?tab=files) | [3](https://github.com/ArialSenki/EldenRing-MO2-Support/releases) |
+| [BG3 Script Extender](https://github.com/ArialSenki/bg3se/blob/unofficial-fork/HISTORY.md) | [6](https://www.nexusmods.com/baldursgate3/mods/27294?tab=files) | [6](https://github.com/ArialSenki/bg3se/releases) |
+| [Freecam](#freecam--compatibility-port) | [3](https://www.nexusmods.com/eldenring/mods/11208?tab=files) | — |
+| [Adaptive Bar Scaling](#adaptive-bar-scaling--compatibility-port) | [7](https://www.nexusmods.com/eldenring/mods/11129?tab=files) | — |
+| **Total** | **101** | **97** |
 
-The ten projects below have **101 entries on Nexus** and **44 releases on GitHub**. A version can appear on both sites. NativeTweaks includes two optional downloads.
+There are 82 versions on both sites. Fifteen MO2 Revamped releases are exclusive to GitHub. Dates can differ when I add an older Nexus download to GitHub. A GitHub release includes its own **Assets** section. For a playable build, choose the installer or mod archive there.
 
-Los diez proyectos suman **101 entradas en Nexus** y **44 publicaciones en GitHub**. Una misma versión puede figurar en ambas plataformas. NativeTweaks incluye dos descargas opcionales.
+## Source and older builds
 
-| Project / Proyecto | Nexus | GitHub |
-| --- | --- | --- |
-| [MO2 Revamped](https://github.com/ArialSenki/MO2-Revamped/blob/main/HISTORY.md) | 11 | 26 |
-| [NativeTweaks](https://github.com/ArialSenki/NativeTweaks/blob/main/HISTORY.md) | 36 | 4 |
-| [Multiple Spirit Ashes](https://github.com/ArialSenki/MultipleSpiritAshes/blob/main/HISTORY.md) | 15 | 5 |
-| [NPC Spawner](https://github.com/ArialSenki/NpcSpawner/blob/main/HISTORY.md) | 7 | 2 |
-| [Tarnished HUD](https://github.com/ArialSenki/Tarnished/blob/main/HISTORY.md#tarnished-hud) | 7 | 2 |
-| [Tarnished Vitals](https://github.com/ArialSenki/Tarnished/blob/main/HISTORY.md#tarnished-vitals) | 6 | 2 |
-| [Freecam · compatibility port](#freecam--compatibility-port) | 3 | 0 |
-| [Adaptive Bar Scaling · compatibility port](#adaptive-bar-scaling--compatibility-port) | 7 | 0 |
-| [Elden Ring MO2 Support Plugin](#elden-ring-mo2-support-plugin) | 3 | 0 |
-| [BG3 Script Extender](https://github.com/ArialSenki/bg3se/blob/unofficial-fork/HISTORY.md) | 6 | 3 |
+- [MO2 Revamped](https://github.com/ArialSenki/MO2-Revamped/blob/main/HISTORY.md) lists the installers and source tags separately from the development builds.
+- [NativeTweaks r158–r165](https://github.com/ArialSenki/NativeTweaks/blob/main/HISTORY.md#source-with-both-mods) have separate source downloads with both built-in mods. You can also [identify the ERNativeUI DLL](https://github.com/ArialSenki/ERNativeUI/blob/main/HISTORY.md) in each player ZIP.
+- I label a download **Record** if I could verify the original files without finding the exact source. Some [Tarnished Vitals](https://github.com/ArialSenki/Tarnished/blob/main/HISTORY.md#early-vitals-files) versions have different DLLs for different game patches.
 
-[ERNativeUI](https://github.com/ArialSenki/ERNativeUI/tree/nativetweaks) is a dependency of NativeTweaks. [See bundled versions and Flammrock’s original releases](https://github.com/ArialSenki/ERNativeUI/blob/main/HISTORY.md). / [Versiones incluidas y publicaciones originales de Flammrock](https://github.com/ArialSenki/ERNativeUI/blob/main/HISTORY.md).
+## Why some files stay on Nexus
+
+Nine early releases include modified Elden Ring interface files (`.gfx`). I haven’t confirmed permission to redistribute those game assets on GitHub, so I’ve kept the original downloads on Nexus. You can still find the dates and notes for [NativeTweaks](https://github.com/ArialSenki/NativeTweaks/blob/main/HISTORY.md#why-some-files-stay-on-nexus), [Multiple Spirit Ashes](https://github.com/ArialSenki/MultipleSpiritAshes/blob/main/HISTORY.md#why-the-first-version-is-on-nexus) and [Tarnished HUD](https://github.com/ArialSenki/Tarnished/blob/main/HISTORY.md#tarnished-hud).
+
+The two compatibility ports below are also available on Nexus only. Please check the original projects’ credits and permissions on each page.
 
 ## Freecam · compatibility port
 
-[Files](https://www.nexusmods.com/eldenring/mods/11208?tab=files) · [Nexus changelog](https://www.nexusmods.com/eldenring/mods/11208?tab=logs)
+[Files](https://www.nexusmods.com/eldenring/mods/11208?tab=files) · [Changelog](https://www.nexusmods.com/eldenring/mods/11208?tab=logs)
 
-| Version / Versión | Nexus Mods | GitHub Releases |
-| --- | --- | --- |
-| `2.0.3-port19` | [2026-10-24](https://www.nexusmods.com/eldenring/mods/11208?tab=files) | — |
-| `2.0.3-port18` | [2026-10-20](https://www.nexusmods.com/eldenring/mods/11208?tab=files) | — |
-| `1` · JP / Chinese support | [2026-10-10](https://www.nexusmods.com/eldenring/mods/11208?tab=files) · [2026-10-03](https://www.nexusmods.com/eldenring/mods/11208?tab=files) | — |
+| Version | Nexus date (UTC) |
+| --- | --- |
+| `2.0.3-port19` | [2026-10-24](https://www.nexusmods.com/eldenring/mods/11208?tab=files) |
+| `2.0.3-port18` | [2026-10-20](https://www.nexusmods.com/eldenring/mods/11208?tab=files) |
+| `1` · JP / Chinese support | [2026-10-03 · 2026-10-10](https://www.nexusmods.com/eldenring/mods/11208?tab=files) |
 
 ## Adaptive Bar Scaling · compatibility port
 
-[Files](https://www.nexusmods.com/eldenring/mods/11129?tab=files) · [Nexus changelog](https://www.nexusmods.com/eldenring/mods/11129?tab=logs)
+[Files](https://www.nexusmods.com/eldenring/mods/11129?tab=files) · [Changelog](https://www.nexusmods.com/eldenring/mods/11129?tab=logs)
 
-| Version / Versión | Nexus Mods | GitHub Releases |
-| --- | --- | --- |
-| `7` | [2026-11-23](https://www.nexusmods.com/eldenring/mods/11129?tab=files) | — |
-| `6` | [2026-10-24 (archive)](https://www.nexusmods.com/eldenring/mods/11129?tab=files&category=archived) | — |
-| `5` | [2026-10-20](https://www.nexusmods.com/eldenring/mods/11129?tab=files) | — |
-| `4` | [2026-10-18 (archive)](https://www.nexusmods.com/eldenring/mods/11129?tab=files&category=archived) | — |
-| `3` | [2026-09-30](https://www.nexusmods.com/eldenring/mods/11129?tab=files) | — |
-| `2` | [2026-09-26](https://www.nexusmods.com/eldenring/mods/11129?tab=files) | — |
-| `1` | [2026-09-26](https://www.nexusmods.com/eldenring/mods/11129?tab=files) | — |
-
-## Elden Ring MO2 Support Plugin
-
-[Files](https://www.nexusmods.com/eldenring/mods/11154?tab=files) · [Nexus changelog](https://www.nexusmods.com/eldenring/mods/11154?tab=logs)
-
-| Version / Versión | Nexus Mods | GitHub Releases |
-| --- | --- | --- |
-| `1.2` | [2026-09-29](https://www.nexusmods.com/eldenring/mods/11154?tab=files) | — |
-| `1.1` | [2026-09-28](https://www.nexusmods.com/eldenring/mods/11154?tab=files) | — |
-| `1.0` | [2026-09-28](https://www.nexusmods.com/eldenring/mods/11154?tab=files) | — |
+| Version | Nexus date (UTC) |
+| --- | --- |
+| `7` | [2026-11-23](https://www.nexusmods.com/eldenring/mods/11129?tab=files) |
+| `6` | [2026-10-24 (archive)](https://www.nexusmods.com/eldenring/mods/11129?tab=files&category=archived) |
+| `5` | [2026-10-20](https://www.nexusmods.com/eldenring/mods/11129?tab=files) |
+| `4` | [2026-10-18 (archive)](https://www.nexusmods.com/eldenring/mods/11129?tab=files&category=archived) |
+| `3` | [2026-09-30](https://www.nexusmods.com/eldenring/mods/11129?tab=files) |
+| `2` | [2026-09-26](https://www.nexusmods.com/eldenring/mods/11129?tab=files) |
+| `1` | [2026-09-26](https://www.nexusmods.com/eldenring/mods/11129?tab=files) |
