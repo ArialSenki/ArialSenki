@@ -10,18 +10,18 @@ The ten projects below have **101 entries on Nexus** and **44 releases on GitHub
 
 Los diez proyectos suman **101 entradas en Nexus** y **44 publicaciones en GitHub**. Una misma versión puede figurar en ambas plataformas. NativeTweaks incluye dos descargas opcionales.
 
-| Project / Proyecto | Nexus | GitHub Releases | History / Historial |
-| --- | ---: | ---: | --- |
-| MO2 Revamped | 11 | 26 | [Versions / Versiones](https://github.com/ArialSenki/MO2-Revamped/blob/main/HISTORY.md) |
-| NativeTweaks | 36 | 4 | [Versions / Versiones](https://github.com/ArialSenki/NativeTweaks/blob/main/HISTORY.md) |
-| Multiple Spirit Ashes | 15 | 5 | [Versions / Versiones](https://github.com/ArialSenki/MultipleSpiritAshes/blob/main/HISTORY.md) |
-| NPC Spawner | 7 | 2 | [Versions / Versiones](https://github.com/ArialSenki/NpcSpawner/blob/main/HISTORY.md) |
-| Tarnished HUD | 7 | 2 | [Versions / Versiones](https://github.com/ArialSenki/Tarnished/blob/main/HISTORY.md) |
-| Tarnished Vitals | 6 | 2 | [Versions / Versiones](https://github.com/ArialSenki/Tarnished/blob/main/HISTORY.md) |
-| Freecam · compatibility port | 3 | 0 | [Versions / Versiones](#freecam--compatibility-port) |
-| Adaptive Bar Scaling · compatibility port | 7 | 0 | [Versions / Versiones](#adaptive-bar-scaling--compatibility-port) |
-| Elden Ring MO2 Support Plugin | 3 | 0 | [Versions / Versiones](#elden-ring-mo2-support-plugin) |
-| BG3 Script Extender | 6 | 3 | [Versions / Versiones](https://github.com/ArialSenki/bg3se/blob/unofficial-fork/HISTORY.md) |
+| Project / Proyecto | Nexus | GitHub |
+| --- | --- | --- |
+| [MO2 Revamped](https://github.com/ArialSenki/MO2-Revamped/blob/main/HISTORY.md) | 11 | 26 |
+| [NativeTweaks](https://github.com/ArialSenki/NativeTweaks/blob/main/HISTORY.md) | 36 | 4 |
+| [Multiple Spirit Ashes](https://github.com/ArialSenki/MultipleSpiritAshes/blob/main/HISTORY.md) | 15 | 5 |
+| [NPC Spawner](https://github.com/ArialSenki/NpcSpawner/blob/main/HISTORY.md) | 7 | 2 |
+| [Tarnished HUD](https://github.com/ArialSenki/Tarnished/blob/main/HISTORY.md#tarnished-hud) | 7 | 2 |
+| [Tarnished Vitals](https://github.com/ArialSenki/Tarnished/blob/main/HISTORY.md#tarnished-vitals) | 6 | 2 |
+| [Freecam · compatibility port](#freecam--compatibility-port) | 3 | 0 |
+| [Adaptive Bar Scaling · compatibility port](#adaptive-bar-scaling--compatibility-port) | 7 | 0 |
+| [Elden Ring MO2 Support Plugin](#elden-ring-mo2-support-plugin) | 3 | 0 |
+| [BG3 Script Extender](https://github.com/ArialSenki/bg3se/blob/unofficial-fork/HISTORY.md) | 6 | 3 |
 
 [ERNativeUI](https://github.com/ArialSenki/ERNativeUI/tree/nativetweaks) is a dependency of NativeTweaks. [See bundled versions and Flammrock’s original releases](https://github.com/ArialSenki/ERNativeUI/blob/main/HISTORY.md). / [Versiones incluidas y publicaciones originales de Flammrock](https://github.com/ArialSenki/ERNativeUI/blob/main/HISTORY.md).
 

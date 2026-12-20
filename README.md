@@ -12,13 +12,13 @@ I maintain this unofficial edition of Mod Organizer 2. You can keep a Skyrim mod
 
 To try a build without leaving the game, change a setting in NativeTweaks and bring in a boss with NPC Spawner. **Play offline with Easy Anti-Cheat disabled.**
 
-| Mod | What it does | Files |
-| --- | --- | --- |
-| [NativeTweaks](https://github.com/ArialSenki/NativeTweaks) | Change over 180 settings and edit mod INIs from the System menu. Includes Multiple Spirit Ashes. | [Download](https://www.nexusmods.com/eldenring/mods/11339?tab=files) |
-| [Multiple Spirit Ashes](https://github.com/ArialSenki/MultipleSpiritAshes) | Standalone summons. Call several spirits and dismiss them one at a time. | [Download](https://www.nexusmods.com/eldenring/mods/11158?tab=files) |
-| [NPC Spawner](https://github.com/ArialSenki/NpcSpawner) | Press F11 to spawn enemies, bosses or NPCs. | [Download](https://www.nexusmods.com/eldenring/mods/11612?tab=files) |
-| [Tarnished HUD](https://github.com/ArialSenki/Tarnished) | Make the bars shorter or longer without changing your stats. | [Download](https://www.nexusmods.com/eldenring/mods/11123?tab=files) |
-| [Tarnished Vitals](https://github.com/ArialSenki/Tarnished) | Adjust maximum HP, FP, stamina and regeneration. | [Download](https://www.nexusmods.com/eldenring/mods/11105?tab=files) |
+| Mod | What it does |
+| --- | --- |
+| [NativeTweaks](https://github.com/ArialSenki/NativeTweaks)<br>[Download](https://www.nexusmods.com/eldenring/mods/11339?tab=files) | Change over 180 settings and edit mod INIs from the System menu. Includes Multiple Spirit Ashes. |
+| [Multiple Spirit Ashes](https://github.com/ArialSenki/MultipleSpiritAshes)<br>[Download](https://www.nexusmods.com/eldenring/mods/11158?tab=files) | Standalone summons. Call several spirits and dismiss them one at a time. |
+| [NPC Spawner](https://github.com/ArialSenki/NpcSpawner)<br>[Download](https://www.nexusmods.com/eldenring/mods/11612?tab=files) | Press F11 to spawn enemies, bosses or NPCs. |
+| [Tarnished HUD](https://github.com/ArialSenki/Tarnished)<br>[Download](https://www.nexusmods.com/eldenring/mods/11123?tab=files) | Make the bars shorter or longer without changing your stats. |
+| [Tarnished Vitals](https://github.com/ArialSenki/Tarnished)<br>[Download](https://www.nexusmods.com/eldenring/mods/11105?tab=files) | Adjust maximum HP, FP, stamina and regeneration. |
 
 I also maintain compatibility ports of [Freecam](https://www.nexusmods.com/eldenring/mods/11208?tab=files) and [Adaptive Bar Scaling](https://www.nexusmods.com/eldenring/mods/11129?tab=files), plus the [Elden Ring plugin for the original MO2](https://www.nexusmods.com/eldenring/mods/11154?tab=files).
 

@@ -12,13 +12,13 @@ Mantengo esta edición no oficial de Mod Organizer 2. Puedes tener una lista de 
 
 Para probar una build sin salir del juego, ajusta los valores en NativeTweaks e invoca a un jefe con NPC Spawner. **Juega sin conexión y con Easy Anti-Cheat desactivado.**
 
-| Mod | Qué hace | Archivos |
-| --- | --- | --- |
-| [NativeTweaks](https://github.com/ArialSenki/NativeTweaks) | Cambia más de 180 ajustes y edita los INI de tus mods desde Sistema. Incluye Multiple Spirit Ashes. | [Descarga](https://www.nexusmods.com/eldenring/mods/11339?tab=files) |
-| [Multiple Spirit Ashes](https://github.com/ArialSenki/MultipleSpiritAshes) | Versión independiente. Invoca varios espíritus y despídelos de uno en uno. | [Descarga](https://www.nexusmods.com/eldenring/mods/11158?tab=files) |
-| [NPC Spawner](https://github.com/ArialSenki/NpcSpawner) | Pulsa F11 para invocar enemigos, jefes o PNJ. | [Descarga](https://www.nexusmods.com/eldenring/mods/11612?tab=files) |
-| [Tarnished HUD](https://github.com/ArialSenki/Tarnished) | Acorta o alarga las barras sin cambiar tus atributos. | [Descarga](https://www.nexusmods.com/eldenring/mods/11123?tab=files) |
-| [Tarnished Vitals](https://github.com/ArialSenki/Tarnished) | Ajusta los máximos de vida, PC y resistencia, y su regeneración. | [Descarga](https://www.nexusmods.com/eldenring/mods/11105?tab=files) |
+| Mod | Qué hace |
+| --- | --- |
+| [NativeTweaks](https://github.com/ArialSenki/NativeTweaks)<br>[Descarga](https://www.nexusmods.com/eldenring/mods/11339?tab=files) | Cambia más de 180 ajustes y edita los INI de tus mods desde Sistema. Incluye Multiple Spirit Ashes. |
+| [Multiple Spirit Ashes](https://github.com/ArialSenki/MultipleSpiritAshes)<br>[Descarga](https://www.nexusmods.com/eldenring/mods/11158?tab=files) | Versión independiente. Invoca varios espíritus y despídelos de uno en uno. |
+| [NPC Spawner](https://github.com/ArialSenki/NpcSpawner)<br>[Descarga](https://www.nexusmods.com/eldenring/mods/11612?tab=files) | Pulsa F11 para invocar enemigos, jefes o PNJ. |
+| [Tarnished HUD](https://github.com/ArialSenki/Tarnished)<br>[Descarga](https://www.nexusmods.com/eldenring/mods/11123?tab=files) | Acorta o alarga las barras sin cambiar tus atributos. |
+| [Tarnished Vitals](https://github.com/ArialSenki/Tarnished)<br>[Descarga](https://www.nexusmods.com/eldenring/mods/11105?tab=files) | Ajusta los máximos de vida, PC y resistencia, y su regeneración. |
 
 También mantengo adaptaciones de [Freecam](https://www.nexusmods.com/eldenring/mods/11208?tab=files) y [Adaptive Bar Scaling](https://www.nexusmods.com/eldenring/mods/11129?tab=files), además del [complemento de Elden Ring para el MO2 original](https://www.nexusmods.com/eldenring/mods/11154?tab=files).
 
