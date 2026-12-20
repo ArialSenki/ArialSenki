@@ -1,6 +1,6 @@
 ## Hola, soy ArialSenki
 
-[English](https://github.com/ArialSenki) · [Todos mis mods](https://www.nexusmods.com/profile/ArialSenki)
+[English](https://github.com/ArialSenki) · [Todos mis mods](https://www.nexusmods.com/profile/ArialSenki) · [Historial de versiones](https://github.com/ArialSenki/ArialSenki/blob/main/HISTORY.md)
 
 Hago mods para Elden Ring. Si te gusta probar distintas combinaciones de equipo, puedes cambiar un ajuste con NativeTweaks, invocar a un jefe con NPC Spawner y ver qué tal funciona sin salir del juego.
 

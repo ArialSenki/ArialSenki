@@ -1,6 +1,6 @@
 ## Hi, I’m ArialSenki
 
-[Leer en español](https://github.com/ArialSenki/ArialSenki/blob/main/README.es.md) · [All my mods](https://www.nexusmods.com/profile/ArialSenki)
+[Leer en español](https://github.com/ArialSenki/ArialSenki/blob/main/README.es.md) · [All my mods](https://www.nexusmods.com/profile/ArialSenki) · [Release history](https://github.com/ArialSenki/ArialSenki/blob/main/HISTORY.md)
 
 I make mods for Elden Ring. If you like trying out builds, you can change a setting in NativeTweaks, bring in a boss with NPC Spawner and see how it feels without leaving the game.
 
