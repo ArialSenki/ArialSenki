@@ -2,9 +2,13 @@
 
 **2026-12-20** · [Mod directory / Catálogo](https://github.com/ArialSenki)
 
-Click a date to open the corresponding Nexus file list or GitHub release. **Archive** marks retired files. A dash means I found no matching entry on that platform. I group variants under the same version. Matching numbers do not guarantee identical files.
+Choose a project to see its downloads. Click a date for the Nexus file list or the GitHub release. A linked version opens its source, with † for a matching commit. **Archive** marks retired files. A dash means I found no matching entry on that platform. I group variants under the same version. Matching numbers do not guarantee identical files.
 
-Pulsa una fecha para abrir la lista de archivos de Nexus o la publicación de GitHub. **Archive** indica archivos retirados. Un guion indica que no encontré una publicación equivalente en esa plataforma. Agrupo las variantes de una misma versión. Las fechas pueden diferir entre plataformas y los archivos pueden ser distintos.
+Elige un proyecto y abre una fecha para ver sus archivos en Nexus o la publicación de GitHub. Las versiones con enlace apuntan al código y † identifica un cambio concreto. **Archive** indica archivos retirados. Un guion indica que no encontré una publicación equivalente en esa plataforma. Agrupo las variantes de una misma versión. Las fechas pueden diferir entre plataformas y los archivos pueden ser distintos.
+
+The ten projects below have **101 entries on Nexus** and **44 releases on GitHub**. A version can appear on both sites. NativeTweaks includes two optional downloads.
+
+Los diez proyectos suman **101 entradas en Nexus** y **44 publicaciones en GitHub**. Una misma versión puede figurar en ambas plataformas. NativeTweaks incluye dos descargas opcionales.
 
 | Project / Proyecto | Nexus | GitHub Releases | History / Historial |
 | --- | ---: | ---: | --- |
