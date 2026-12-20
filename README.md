@@ -1,32 +1,37 @@
-### I’m ArialSenki.
+## Hi, I’m ArialSenki
 
-I make mods, you’ll find all of them on my [Nexus Mods page](https://www.nexusmods.com/profile/ArialSenki), and some are open source here.
+[Leer en español](https://github.com/ArialSenki/ArialSenki/blob/main/README.es.md) · [All my mods](https://www.nexusmods.com/profile/ArialSenki)
 
-For bugs or suggestions, use each mod’s Bugs or Posts tab on Nexus, or open an issue in its repository, and include your game version and mod loader. I answer in English or Spanish.
+I make mods for Elden Ring. If you like trying out builds, you can change a setting in NativeTweaks, bring in a boss with NPC Spawner and see how it feels without leaving the game.
 
----
+### Mod management
 
-### Soy ArialSenki.
+**[MO2 Revamped](https://github.com/ArialSenki/MO2-Revamped)** · [Download](https://www.nexusmods.com/site/mods/2612?tab=files)
 
-Hago mods. Los encontrarás todos en mi [página de Nexus Mods](https://www.nexusmods.com/profile/ArialSenki), y algunos son de código abierto aquí.
+Manage profiles, install collections and keep separate saves for Elden Ring and Nightreign.
 
-Para errores o sugerencias, usa la pestaña Bugs o Posts de cada mod en Nexus, o abre un issue en su repositorio, e indica la versión del juego y el cargador de mods que usas. Respondo en inglés o en español.
+### Elden Ring
 
-## Mod directory / Catálogo de mods
+Play offline with Easy Anti-Cheat disabled.
 
-Download links go to the project's file page, where you can check its current version and compatibility. / Los enlaces de descarga llevan a la pestaña de archivos de cada proyecto, donde puedes comprobar la versión y la compatibilidad.
+| Mod | What it does | Files |
+| --- | --- | --- |
+| [NativeTweaks](https://github.com/ArialSenki/NativeTweaks) | Change over 180 settings and edit mod INIs from the System menu. Includes Multiple Spirit Ashes. | [Download](https://www.nexusmods.com/eldenring/mods/11339?tab=files) |
+| [Multiple Spirit Ashes](https://github.com/ArialSenki/MultipleSpiritAshes) | Summon several ashes and dismiss them one at a time. Get this if you only want the summons. | [Download](https://www.nexusmods.com/eldenring/mods/11158?tab=files) |
+| [NPC Spawner](https://github.com/ArialSenki/NpcSpawner) | Bring a boss to your location to try a build. Open the menu with F11. | [Download](https://www.nexusmods.com/eldenring/mods/11612?tab=files) |
+| [Tarnished HUD](https://github.com/ArialSenki/Tarnished) | Make the bars shorter or longer without changing your stats. | [Download](https://www.nexusmods.com/eldenring/mods/11123?tab=files) |
+| [Tarnished Vitals](https://github.com/ArialSenki/Tarnished) | Adjust maximum HP, FP, stamina and regeneration. | [Download](https://www.nexusmods.com/eldenring/mods/11105?tab=files) |
 
-| Mod | Download / Descarga | Code / Código | Support / Soporte | About / Descripción |
-| --- | --- | --- | --- | --- |
-| MO2 Revamped | [Nexus Mods](https://www.nexusmods.com/site/mods/2612?tab=files) | [GitHub](https://github.com/ArialSenki/MO2-Revamped) | [Issues](https://github.com/ArialSenki/MO2-Revamped/issues) | Mod manager / Gestor de mods |
-| NativeTweaks | [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11339?tab=files) | [GitHub](https://github.com/ArialSenki/NativeTweaks) | [Issues](https://github.com/ArialSenki/NativeTweaks/issues) | In-game settings / Ajustes en el juego |
-| Multiple Spirit Ashes | [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11158?tab=files) | [GitHub](https://github.com/ArialSenki/MultipleSpiritAshes) | [Issues](https://github.com/ArialSenki/MultipleSpiritAshes/issues) | Standalone; included in NativeTweaks / Independiente; incluido en NativeTweaks |
-| NPC Spawner | [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11612?tab=files) | [GitHub](https://github.com/ArialSenki/NpcSpawner) | [Issues](https://github.com/ArialSenki/NpcSpawner/issues) | NPC and boss spawner / Invocador de PNJ y jefes |
-| Tarnished HUD | [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11123?tab=files) | [GitHub](https://github.com/ArialSenki/Tarnished) | [Issues](https://github.com/ArialSenki/Tarnished/issues) | Visual bar widths / Anchura visual de las barras |
-| Tarnished Vitals | [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11105?tab=files) | [GitHub](https://github.com/ArialSenki/Tarnished) | [Issues](https://github.com/ArialSenki/Tarnished/issues) | Health, FP and stamina / Vida, PC y resistencia |
-| Freecam compatibility port | [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11208?tab=files) | — | [Nexus Posts](https://www.nexusmods.com/eldenring/mods/11208?tab=posts) | Compatibility port / Adaptación de compatibilidad |
-| Adaptive Bar Scaling compatibility port | [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11129?tab=files) | — | [Nexus Posts](https://www.nexusmods.com/eldenring/mods/11129?tab=posts) | Compatibility port / Adaptación de compatibilidad |
-| Elden Ring MO2 Support Plugin | [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11154?tab=files) | — | [Nexus Posts](https://www.nexusmods.com/eldenring/mods/11154?tab=posts) | Original MO2 plugin / Complemento para el MO2 original |
-| BG3 Script Extender: unofficial fork | [Nexus Mods](https://www.nexusmods.com/baldursgate3/mods/27294?tab=files) | [GitHub](https://github.com/ArialSenki/bg3se) | [Issues](https://github.com/ArialSenki/bg3se/issues) | Unofficial fork of Norbyte’s extender / Fork no oficial del extensor de Norbyte |
+I also maintain compatibility ports of [Freecam](https://www.nexusmods.com/eldenring/mods/11208?tab=files) and [Adaptive Bar Scaling](https://www.nexusmods.com/eldenring/mods/11129?tab=files), plus the [Elden Ring plugin for the original MO2](https://www.nexusmods.com/eldenring/mods/11154?tab=files).
 
-**Dependency / Dependencia:** The [ERNativeUI fork](https://github.com/ArialSenki/ERNativeUI/tree/nativetweaks) is used by NativeTweaks. The [upstream project](https://github.com/Flammrock/ERNativeUI) is maintained separately. / NativeTweaks usa el fork de ERNativeUI; el proyecto original se mantiene por separado.
+### Baldur’s Gate 3
+
+**[BG3 Script Extender](https://github.com/ArialSenki/bg3se)** · [Download](https://www.nexusmods.com/baldursgate3/mods/27294?tab=files)
+
+My unofficial fork of [Norbyte’s Script Extender](https://github.com/Norbyte/bg3se) loads locally and keeps crash reports on your PC.
+
+### Found a bug?
+
+Click the project name and open **Issues**, or use **Bugs** or **Posts** on Nexus. Tell me which game and mod versions you’re using, how you load the mod and what happened. English and Spanish are both fine.
+
+**For mod authors** · NativeTweaks uses the [nativetweaks branch](https://github.com/ArialSenki/ERNativeUI/tree/nativetweaks) of my fork of [Flammrock’s ERNativeUI](https://github.com/Flammrock/ERNativeUI).
