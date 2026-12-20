@@ -23,7 +23,7 @@ Los diez proyectos suman **101 entradas en Nexus** y **44 publicaciones en GitHu
 | Elden Ring MO2 Support Plugin | 3 | 0 | [Versions / Versiones](#elden-ring-mo2-support-plugin) |
 | BG3 Script Extender | 6 | 3 | [Versions / Versiones](https://github.com/ArialSenki/bg3se/blob/unofficial-fork/HISTORY.md) |
 
-[ERNativeUI](https://github.com/ArialSenki/ERNativeUI/tree/nativetweaks) is a dependency of NativeTweaks. [Flammrock’s releases](https://github.com/Flammrock/ERNativeUI/releases) belong to the upstream project. / ERNativeUI es una dependencia. Las versiones originales son de Flammrock.
+[ERNativeUI](https://github.com/ArialSenki/ERNativeUI/tree/nativetweaks) is a dependency of NativeTweaks. [See bundled versions and Flammrock’s original releases](https://github.com/ArialSenki/ERNativeUI/blob/main/HISTORY.md). / [Versiones incluidas y publicaciones originales de Flammrock](https://github.com/ArialSenki/ERNativeUI/blob/main/HISTORY.md).
 
 ## Freecam · compatibility port
 
