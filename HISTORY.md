@@ -55,3 +55,17 @@ The two compatibility ports below are also available on Nexus only. Please check
 | `3` | [2026-09-30](https://www.nexusmods.com/eldenring/mods/11129?tab=files) |
 | `2` | [2026-09-26](https://www.nexusmods.com/eldenring/mods/11129?tab=files) |
 | `1` | [2026-09-26](https://www.nexusmods.com/eldenring/mods/11129?tab=files) |
+
+## Links in older READMEs
+
+I keep each tag as it shipped. If an old guide sends you to a missing page or the wrong build, start here.
+
+| What you’re looking for | Where to go |
+| --- | --- |
+| MO2 Revamped | Use the [installer for your version](https://github.com/ArialSenki/MO2-Revamped/blob/main/HISTORY.md) or the [current Nexus page](https://www.nexusmods.com/site/mods/2612). The four game pages linked in dev.3 are retired. |
+| Fallout 4 VR, USVFS or MinHook | These [upstream links](https://github.com/ArialSenki/MO2-Revamped/blob/main/docs/UPSTREAMS.md#links-in-bundled-readmes) replace the relative release link, the build badge and the old MinHook fork. |
+| NativeTweaks | Look up your revision in the [change log](https://github.com/ArialSenki/NativeTweaks/blob/main/CHANGELOG.md). Some early guides refer to `PROGRESS.md`. |
+| Rust dependencies | The bundled `fromsoftware-rs` README refers to examples and crates outside the copy in the mod. See [vswarte’s workspace](https://github.com/vswarte/fromsoftware-rs). Keep the pinned dependencies when building an old revision. |
+| Elden Ring MO2 plugin | The [build guide](https://github.com/ArialSenki/EldenRing-MO2-Support/blob/main/BUILDING.md) links to Zig 0.13.0 for Windows and its checksum. |
+| BG3 Script Extender | See [Calling Lua from Osiris](https://github.com/ArialSenki/bg3se/blob/unofficial-fork/Docs/API.md#calling-lua-from-osiris). For debugging, use [Norbyte’s build and setup guide](https://github.com/Norbyte/bg3se/blob/main/Docs/Debugger.md). My fork omits the debugger servers. |
+| ERNativeUI | See [Flammrock’s 1.0 release](https://github.com/Flammrock/ERNativeUI/releases/tag/ERNativeUI-v1.0.0), [mod compatibility](https://github.com/ArialSenki/ERNativeUI/blob/main/docs/COMPATIBILITY.md), [earlier APIs](https://github.com/ArialSenki/ERNativeUI/blob/main/docs/reference/lifecycle-errors-and-limits.md#earlier-api-binary-compatibility) and [API 1.3 limits](https://github.com/ArialSenki/ERNativeUI/blob/main/docs/reference/lifecycle-errors-and-limits.md#important-api-13-limits). |
