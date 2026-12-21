@@ -1,10 +1,18 @@
-## Mods & tools
+# ArialSenki
 
-[My mods on Nexus](https://www.nexusmods.com/profile/ArialSenki) · [All versions and source](https://github.com/ArialSenki/ArialSenki/blob/main/HISTORY.md) · [Get help](https://github.com/ArialSenki/.github)
+I like tinkering with things, figuring out how they work and occasionally spending way too much time on something that was supposed to be a small change.
+
+Here you'll find my mods, tools and whatever else I end up working on.
+
+You can also find my work on [Nexus Mods](https://www.nexusmods.com/profile/ArialSenki).
+
+## Projects
+
+[Version history and source code](https://github.com/ArialSenki/ArialSenki/blob/main/HISTORY.md) · [Get help](https://github.com/ArialSenki/.github)
 
 ### [MO2 Revamped](https://github.com/ArialSenki/MO2-Revamped)
 
-I maintain this unofficial edition of [Mod Organizer 2](https://github.com/ModOrganizer2/modorganizer). Separate instances keep each game’s files together. For example, you can have a Skyrim mod list, a Cyberpunk 2077 setup and several Baldur’s Gate 3 profiles in one installation. Revamped also handles Nexus Collections and Wabbajack lists.
+I maintain an unofficial edition of [Mod Organizer 2](https://github.com/ModOrganizer2/modorganizer). You can use separate instances to keep each game’s mods and profiles together. Revamped also handles Nexus Collections and Wabbajack lists.
 
 **[Download beta 21](https://github.com/ArialSenki/MO2-Revamped/releases/tag/v1.1.0-beta.21)** · [Nexus Mods](https://www.nexusmods.com/site/mods/2612?tab=files) · [Games and setup](https://github.com/ArialSenki/MO2-Revamped/blob/main/docs/user-guide/games.md) · [Experimental 2.0 build](https://github.com/ArialSenki/MO2-Revamped/releases/tag/v2.0.0-dev.1)
 
@@ -14,7 +22,7 @@ With NativeTweaks I can change a setting and try it out without leaving the game
 
 | Mod | What it does | Downloads |
 | --- | --- | --- |
-| [NativeTweaks](https://github.com/ArialSenki/NativeTweaks) | Change over 180 settings and edit mod INIs in the System menu. Includes both mods below. | [GitHub](https://github.com/ArialSenki/NativeTweaks/releases/tag/r165) · [Nexus](https://www.nexusmods.com/eldenring/mods/11339?tab=files) |
+| [NativeTweaks](https://github.com/ArialSenki/NativeTweaks) | Change over 180 settings and edit mod INIs in the System menu. Includes Multiple Spirit Ashes and NPC Spawner. | [GitHub](https://github.com/ArialSenki/NativeTweaks/releases/tag/r165) · [Nexus](https://www.nexusmods.com/eldenring/mods/11339?tab=files) |
 | [Multiple Spirit Ashes](https://github.com/ArialSenki/MultipleSpiritAshes) | Summon several spirits at once and dismiss one at a time. | [GitHub](https://github.com/ArialSenki/MultipleSpiritAshes/releases/tag/v1.0.7) · [Nexus](https://www.nexusmods.com/eldenring/mods/11158?tab=files) |
 | [NPC Spawner](https://github.com/ArialSenki/NpcSpawner) | Press F11 to try a build against a boss, enemy or NPC. | [GitHub](https://github.com/ArialSenki/NpcSpawner/releases/tag/v1.2.2-beta) · [Nexus](https://www.nexusmods.com/eldenring/mods/11612?tab=files) |
 | [Tarnished HUD](https://github.com/ArialSenki/Tarnished) | Shorten or lengthen the bars on screen while keeping your stats. | [GitHub](https://github.com/ArialSenki/Tarnished/releases/tag/hud-build7) · [Nexus](https://www.nexusmods.com/eldenring/mods/11123?tab=files) |
@@ -30,8 +38,16 @@ My unofficial fork of [Norbyte’s Script Extender](https://github.com/Norbyte/b
 
 **[Download 34-fork.4](https://github.com/ArialSenki/bg3se/releases/tag/34-fork.4)** · [Installation](https://github.com/ArialSenki/bg3se#download-and-install) · [Nexus Mods](https://www.nexusmods.com/baldursgate3/mods/27294?tab=files)
 
-### Found a bug?
-
-[Find the right issue tracker](https://github.com/ArialSenki/.github) or use **Bugs** or **Posts** on Nexus. Tell me the game version, mod version, loader and what you did just before the problem appeared. You can write in English or Spanish.
-
 **For mod authors** · [NativeTweaks source with both built-in mods](https://github.com/ArialSenki/NativeTweaks/tree/source/with-npc-spawner) · [My fork](https://github.com/ArialSenki/ERNativeUI/tree/nativetweaks) of [Flammrock’s ERNativeUI](https://github.com/Flammrock/ERNativeUI)
+
+### Feedback
+
+If you have any questions, suggestions or run into something that doesn't work as expected, feel free to [open an issue](https://github.com/ArialSenki/.github) on the corresponding project.
+
+When reporting a bug, including the version you're using and how to reproduce it helps a lot.
+
+English or Spanish, either is fine.
+
+### Support
+
+If you enjoy my work and feel like supporting what I do, you can find me on [Ko-fi](https://ko-fi.com/arialsenkimods).
